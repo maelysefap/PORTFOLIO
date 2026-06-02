@@ -1,0 +1,150 @@
+/* Cours 2 : Une palette de couleurs plus large avec variables */
+:root {
+  --bg-color: #E0E0DB;
+  --text-main: black;
+  --border-grey: #ccc;
+  --hover-link: #555555;
+}
+
+body {
+  background-color: var(--bg-color);
+  /* Cours 1 : Utilisation Google Fonts */
+  font-family: 'Open Sans', Arial, sans-serif;
+  color: var(--text-main);
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  width: 90%;
+  margin: 0 auto;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 56px;
+  margin-top: 24px;
+  padding-bottom: 24px;
+  /* Espace ajouté pour le header comme demandé */
+}
+
+/* Cours 3 : Bordure multicolore, minimaliste tons bruns (cookie) */
+.multicolor-border {
+  border-bottom: 3px solid;
+  border-image: linear-gradient(to right, #8b5a2b, #cd853f) 1;
+}
+
+.menu {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.menu a {
+  text-decoration: none;
+  color: var(--text-main);
+  font-weight: bold;
+  transition: color 0.3s ease;
+  /* Cours 2 : Nouvelles propriétés */
+}
+
+.menu a:hover {
+  color: var(--hover-link);
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.intro {
+  display: flex;
+  gap: 64px;
+  align-items: flex-start;
+  margin-bottom: 64px;
+}
+
+.intro p {
+  font-size: 72px;
+  line-height: 1.1;
+  margin: 0;
+  font-weight: bold;
+}
+
+.intro img {
+  width: 600px;
+  height: 400px;
+  object-fit: cover;
+  border-radius: 4px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  /* Cours 2 : Nouvelles propriétés */
+}
+
+/* Sections supplémentaires pour la recette */
+.content-section {
+  margin-top: 80px;
+  padding-bottom: 40px;
+}
+
+h3 {
+  font-size: 32px;
+  border-bottom: 3px solid var(--text-main);
+  display: inline-block;
+  margin-bottom: 24px;
+}
+
+ul,
+ol {
+  font-size: 20px;
+  line-height: 1.6;
+}
+
+li {
+  margin-bottom: 12px;
+}
+
+iframe {
+  margin-top: 20px;
+  border-radius: 8px;
+  max-width: 100%;
+}
+
+footer {
+  margin-top: 100px;
+  padding: 40px 0;
+  border-top: 1px solid var(--border-grey);
+  text-align: center;
+  font-size: 14px;
+}
+
+footer i {
+  font-size: 18px;
+  margin: 0 4px;
+}
+
+.social-link {
+  color: var(--text-main);
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.social-link:hover {
+  color: var(--hover-link);
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .intro {
+    flex-direction: column;
+    gap: 32px;
+  }
+
+  .intro p {
+    font-size: 48px;
+  }
+
+  .intro img {
+    width: 100%;
+  }
+}
